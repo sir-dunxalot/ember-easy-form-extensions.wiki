@@ -5,5 +5,9 @@ This addon enhances Ember EasyForm by providing easy event and action handling f
 ## Walkthrough
 
 - [[1. Introduction]]
+- [[2. Form Template]]
+- [[3. Validating Models]]
+- [[4. Saving Models]]
+- [[5. Deleting Models]]
 
 ## Documentation
