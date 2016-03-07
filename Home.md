@@ -1,15 +1,10 @@
-This Ember addon enhances Ember EasyForm by providing easy action handling, validations, and Ember 1.13 support for your forms
+This Ember addon manages form submission in the controller/component and route layers of Ember apps.
 
-**To support Ember 1.13 Easy Form has been temporarily rewritten for Ember CLI. When EasyForm is updated by Dockyard this addon will support that instead of our own form components.**
-
-Ember apps running 1.12 or below may behave unexpectedly.
+It works alongside most form component addons including but not limited to [Ember EasyForm](https://github.com/DockYard/ember-easy-form) and [Ember Paper](https://github.com/miguelcobain/ember-paper).
 
 ## Walkthrough
 
-- [[1. Introduction]]
-- [[2. Form Template]]
-- [[3. Validating Models]]
-- [[4. Saving Models]]
-- [[5. Deleting Models]]
-
-## Documentation
+- [[1. Form Template]]
+- [[2. Validating Models]]
+- [[3. Saving Models]]
+- [[4. Deleting Models]]
